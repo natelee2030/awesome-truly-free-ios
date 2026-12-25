@@ -81,6 +81,7 @@
 - [Apple Health](https://apps.apple.com/us/app/apple-health/id1242545169) – iOS built-in health dashboard.
 - [Pacer Pedometer](https://apps.apple.com/us/app/pacer-pedometer-step-tracker/id600446812) – Free step tracker.
 - [Strava](https://apps.apple.com/us/app/strava-run-ride-hike/id426826309) – Running & cycling tracker (free core).
+- [Stillbell](https://apps.apple.com/us/app/meditation-timer-stillbell/id6846739128) – Offline singing-bowl meditation timer with interval bells.
 
 ---
 
